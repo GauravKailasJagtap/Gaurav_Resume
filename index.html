@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Gaurav Jagtap — System Application Engineer (SAE) with 5+ years of semiconductor, PSoC & Arm MCU enablement, Altium PCB design, and power architecture experience across Infineon Technologies and Renesas Electronics."
+  />
+  <title>Gaurav Jagtap — System Application Engineer (SAE)</title>
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("gj_resume_theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", savedTheme);
+        }
+      } catch (err) {
+        // Fallback silently if storage is restricted under file://
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-monogram" aria-label="Gaurav Jagtap — Back to top">
+        <span class="brand-pin" aria-hidden="true"></span>
+        <span class="brand-code" id="header-monogram">GJ // SAE</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Sections">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#experience" data-section="experience">Experience</a></li>
+          <li><a class="nav-link" href="#achievements" data-section="achievements">Achievements</a></li>
+          <li><a class="nav-link" href="#skills" data-section="skills">Skills</a></li>
+          <li><a class="nav-link" href="#architectures" data-section="architectures">Architectures</a></li>
+          <li><a class="nav-link" href="#profile" data-section="profile">Profile</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-icon-label"
+          id="theme-toggle"
+          aria-label="Switch to Engineering Datasheet light theme"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true"></span>
+          <span class="btn-label-text" id="theme-label">Datasheet Light</span>
+        </button>
+
+        <button
+          type="button"
+          class="btn-primary-action"
+          id="print-btn"
+          aria-label="Export PDF or Print Resume"
+        >
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Export PDF / Print</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="#experience" data-section="experience">01 // Experience</a></li>
+        <li><a class="mobile-nav-link" href="#achievements" data-section="achievements">02 // Achievements</a></li>
+        <li><a class="mobile-nav-link" href="#skills" data-section="skills">03 // Skills Matrix</a></li>
+        <li><a class="mobile-nav-link" href="#architectures" data-section="architectures">04 // Architectures</a></li>
+        <li><a class="mobile-nav-link" href="#profile" data-section="profile">05 // Profile &amp; Specs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section with Animated PCB Canvas -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-name">
+      <canvas id="pcb-canvas" class="pcb-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-layout">
+          <div class="hero-content" id="hero-content">
+            <!-- Rendered dynamically from data.js -->
+          </div>
+
+          <aside class="hero-chip-panel" id="hero-chip-panel" aria-label="Candidate Semiconductor Package Summary">
+            <!-- Rendered dynamically from data.js -->
+          </aside>
+        </div>
+
+        <!-- 4 Animated Telemetry KPI Cards -->
+        <div class="kpi-strip" id="kpi-strip" aria-label="Key Career Highlights">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 // Work Experience -->
+    <section class="section" id="experience" aria-labelledby="heading-experience">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index">01 // EXPERIENCE</span>
+            <h2 class="section-title" id="heading-experience">Engineering Career &amp; PCB-Trace Timeline</h2>
+          </div>
+          <p class="section-desc">
+            Semiconductor application engineering, system enablement, and full-cycle hardware bring-up.
+          </p>
+        </div>
+
+        <div class="timeline-controls">
+          <div class="filter-pills" id="experience-filters" role="group" aria-label="Filter experience by engineering domain">
+            <!-- Rendered dynamically from data.js -->
+          </div>
+          <button type="button" class="btn-secondary-sm" id="toggle-all-drawers">
+            Collapse All Drawers
+          </button>
+        </div>
+
+        <div class="timeline-wrapper" id="experience-timeline">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 // Achievements & Certifications -->
+    <section class="section section-alt" id="achievements" aria-labelledby="heading-achievements">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index">02 // CREDENTIALS</span>
+            <h2 class="section-title" id="heading-achievements">Achievements &amp; Certifications Spotlight</h2>
+          </div>
+          <p class="section-desc">
+            Recognized Altium Designer technical authority and regional APAC enablement facilitator.
+          </p>
+        </div>
+
+        <div class="cert-grid" id="achievements-grid">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 // Silicon & Skills Matrix -->
+    <section class="section" id="skills" aria-labelledby="heading-skills">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index">03 // SILICON &amp; SKILLS</span>
+            <h2 class="section-title" id="heading-skills">Interactive Cross-Filterable Skills Matrix</h2>
+          </div>
+          <p class="section-desc">
+            Select any skill chip to highlight matching experience nodes and engineering architectures across the datasheet.
+          </p>
+        </div>
+
+        <div class="skill-filter-banner" id="skill-filter-banner" role="status" aria-live="polite" hidden>
+          <div class="skill-filter-info">
+            <span class="filter-dot" aria-hidden="true"></span>
+            <span>
+              Filtering by <strong id="active-skill-name"></strong>
+              <span class="filter-counts" id="active-skill-counts"></span>
+            </span>
+          </div>
+          <div class="skill-filter-actions">
+            <a href="#experience" class="banner-jump-link">Timeline Matches &uarr;</a>
+            <a href="#architectures" class="banner-jump-link">Architecture Matches &darr;</a>
+            <button type="button" class="btn-reset-filter" id="reset-skill-filter">Reset Filter</button>
+          </div>
+        </div>
+
+        <div class="skills-matrix-grid" id="skills-matrix">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 // Engineering Solution Showcase -->
+    <section class="section section-alt" id="architectures" aria-labelledby="heading-architectures">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index">04 // ARCHITECTURES</span>
+            <h2 class="section-title" id="heading-architectures">Engineering Solution Showcase</h2>
+          </div>
+          <p class="section-desc">
+            Select any system card to inspect interactive block diagrams, interfaces, power trees, and EDA workflows.
+          </p>
+        </div>
+
+        <div class="arch-grid" id="architectures-grid">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 // Languages & Engineering Interests -->
+    <section class="section" id="profile" aria-labelledby="heading-profile">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index">05 // TELEMETRY SPECS</span>
+            <h2 class="section-title" id="heading-profile">Languages &amp; Engineering Interests</h2>
+          </div>
+          <p class="section-desc">
+            Communication proficiencies and core hardware/embedded engineering focus areas.
+          </p>
+        </div>
+
+        <div class="specs-footer-grid" id="specs-footer-grid">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Datasheet Footer -->
+  <footer class="site-footer" id="site-footer">
+    <!-- Rendered dynamically from data.js -->
+  </footer>
+
+  <!-- Architecture Deep-Dive Modal -->
+  <div
+    class="modal-backdrop"
+    id="arch-modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" id="arch-modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="modal-code" id="modal-code"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-subtitle" id="modal-subtitle"></p>
+        </div>
+        <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close architecture modal">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <div class="modal-diagram-frame" id="modal-diagram-frame">
+          <!-- Inline SVG Block Diagram injected dynamically -->
+        </div>
+        <div class="modal-details-grid">
+          <div class="modal-scope-col">
+            <h4 class="modal-subheading">Engineering Scope &amp; Deliverables</h4>
+            <ul class="modal-scope-list" id="modal-scope-list"></ul>
+          </div>
+          <div class="modal-meta-col">
+            <h4 class="modal-subheading">Silicon, Protocols &amp; Toolchain</h4>
+            <div class="modal-tools-list" id="modal-tools-list"></div>
+            <p class="modal-company-note" id="modal-company-note"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary-sm" id="modal-prev-btn">&larr; Previous System</button>
+        <span class="modal-hint">Press <kbd>Esc</kbd> to close</span>
+        <button type="button" class="btn-secondary-sm" id="modal-next-btn">Next System &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy-to-Clipboard Toast Region -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts loaded classically for 100% file:// compatibility -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
