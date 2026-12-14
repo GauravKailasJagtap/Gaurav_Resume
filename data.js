@@ -8,7 +8,7 @@
 window.RESUME_DATA = {
   meta: {
     docId: "GJ-SAE-DS-2026",
-    revision: "REV 2.4",
+    revision: "REV 2.6",
     statusText: "SYSTEM APPLICATION ENGINEER // ACTIVE"
   },
 
